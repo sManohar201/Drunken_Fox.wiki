@@ -10,6 +10,8 @@ To check if it is installed properly, run the following command.
     `roslaunch jackal_gazebo jackal_world.launch`  
 If a Gazebo environment pops up with the jackal robot and obstacles, you are good to follow the remaining tutorials.  
 
-To start with you have to create and configure a [ROS environment](http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment).  
+_**STEP 1:**_ Create and configure a [ROS environment](http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment).  
+
+_**STEP 2:**_ Create a [ROS package](http://wiki.ros.org/ROS/Tutorials/CreatingPackage). 
 
 
