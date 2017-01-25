@@ -2,7 +2,10 @@
 This tutorial gives a step by step instruction to simulate a jackal in gazebo.  
 
 ### Random walk and Tele-operation of a Clearpath jackal robot in an empty Gazebo world.  
-In order to run this simulation you have to make sure that your computer has Ubuntu 14.04 with ROS Indigo. Follow the [link](http://wiki.ros.org/indigo/Installation/Ubuntu) to install ROS Indigo, in case you don't have one.
+In order for the simulation to run you have to make sure that your computer has Ubuntu 14.04 with ROS Indigo. Follow the [link](http://wiki.ros.org/indigo/Installation/Ubuntu) to install ROS Indigo, in case you don't have one.  
+
+First step is to install the jackal robot simulator package. To do so, follow the commands below.
+    sudo apt-get install ros-indigo-jackal-simulator ros-indigo-jackal-desktop
  
   
 
