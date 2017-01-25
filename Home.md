@@ -51,8 +51,8 @@ The random motion is performed by the following code,
             pub.publish(msg)
             drive_count=drive_count-1
     ```  
-The variables `spin_count` and `drive_count` take random integers from 1 to 20. At the instance when the value of the variable is 1, the loop's condition is violated and the program exists the loop.  
-
+The variables `spin_count` and `drive_count` take random integers from 1 to 20. The loop will run until the variables value is decremented to zero.
+ 
 _**STEP 5:**_ Add `teleop_twist_keyboard` package for tele-operation.  
 Install the `teleop_twist_keyboard` package.  
 `sudo apt-get install ros-kinetic-teleop-twist-keyboard`  
