@@ -6,7 +6,10 @@ In order for the simulation to run you have to make sure that your computer has 
 
 First step is to install the jackal robot simulator package. To do so, follow the command below.
     `sudo apt-get install ros-indigo-jackal-simulator ros-indigo-jackal-desktop`  
-To check if it is installed properly, run the following command.
-    `roslaunch jackal_gazebo jackal_world.launch`
-If a Gazebo environment pops up with the jackal robot and obstacles, you are good to follow the remaining tutorials.
+To check if it is installed properly, run the following command.  
+    `roslaunch jackal_gazebo jackal_world.launch`  
+If a Gazebo environment pops up with the jackal robot and obstacles, you are good to follow the remaining tutorials.  
+
+To start with you have to create and configure a [ROS environment](http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment).  
+
 
