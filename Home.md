@@ -12,6 +12,9 @@ If a Gazebo environment pops up with the jackal robot and obstacles, you are goo
 
 _**STEP 1:**_ Create and configure a [ROS environment](http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment).  
 
-_**STEP 2:**_ Create a [ROS package](http://wiki.ros.org/ROS/Tutorials/CreatingPackage). 
+_**STEP 2:**_ Create a [ROS package](http://wiki.ros.org/ROS/Tutorials/CreatingPackage).  
+The package dependencies are, `geometry_msgs` `rospy` `std_msgs`
+
+Once you are done with it, you can move to the main part of the project. 
 
 
