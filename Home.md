@@ -21,7 +21,7 @@ Rename the `jackal_world.launch` file and make the following changes.
 Add: `<arg name="world_name" default="$(find jackal_sim)/worlds/empty.world" />`  
 Remove: `<arg name="world_name" default="$(find jackal_gazebo)/worlds/jackal_race.world" />`  
 
-Copy `empty.world` file from the repository and place it under a folder `world` in your package.
+Copy `empty.world` file from the repository and place it under a folder `worlds` in your package.
 This will remove the obstacles from the simulation environment.
 
 _**STEP 4:**_ Implement Random walk in the gazebo simulation.  
@@ -55,7 +55,7 @@ The variables `spin_count` and `drive_count` take random integers from 1 to 20. 
  
 _**STEP 5:**_ Add `teleop_twist_keyboard` package for tele-operation.  
 Install the `teleop_twist_keyboard` package.  
-`sudo apt-get install ros-kinetic-teleop-twist-keyboard`  
+`sudo apt-get install ros-indigo-teleop-twist-keyboard`  
 
 At this point jackal robot is capable of doing the random motion and reacting to the commands sent from the keyboard. The way it differentiates between the random motion messages and the teleop messages is by the publishing rate. If the subscriber hears messages at 5Hz, then the random motion is performed. It the rate is higher than 10Hz, then it switches to the teleop messages.  
 
